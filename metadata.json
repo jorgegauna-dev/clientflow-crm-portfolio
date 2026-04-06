@@ -1,0 +1,5 @@
+{
+  "name": "ClientFlow CRM",
+  "description": "A professional full-stack CRM for managing clients and tasks with Next.js and Supabase.",
+  "requestFramePermissions": []
+}
